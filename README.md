@@ -1,0 +1,55 @@
+# DevOps & Cloud Engineering Projects
+
+A centralized repository containing practical, hands-on DevOps and Cloud Engineering projects, automation scripts, infrastructure workflows, and operational tooling.
+
+---
+
+## 📌 Projects Directory
+
+| # | Project Name | Tech Stack | Description | Status |
+| :---: | :--- | :--- | :--- | :---: |
+| **01** | [**Nginx Log Analyser**](./project1-nginx-logs-analyser) | `Bash`, `awk`, `grep`, `sort` | Automated shell script to parse Nginx access logs and report top IPs, requested paths, response codes, and user agents. | ✅ Completed |
+| **02** | *Upcoming Project* | `TBD` | *In progress / Planned* | ⏳ Upcoming |
+| **03** | *Upcoming Project* | `TBD` | *In progress / Planned* | ⏳ Upcoming |
+
+---
+
+## 📁 Repository Structure
+
+Each project is self-contained in its own directory with its own source code, sample data, and dedicated documentation:
+
+```text
+devops-projects/
+├── project1-nginx-logs-analyser/     # Project 1: Nginx Access Log Analysis
+│   ├── nginx-logs-analyser.sh        # Core shell script
+│   ├── nginx-access.log.txt          # Sample access logs
+│   └── README.md                     # Project-specific documentation
+│
+└── README.md                         # Main repository index (this file)
+```
+
+---
+
+## 🛠️ Technologies & Tools
+
+- **Scripting & Automation**: Bash, Linux POSIX Utilities (`awk`, `sed`, `grep`, `sort`, `uniq`), Python
+- **Version Control**: Git, GitHub
+- **Cloud & DevOps**: AWS, Docker, Kubernetes, Terraform, CI/CD Pipelines
+
+---
+
+## 🚀 Getting Started
+
+### 1. Clone the Repository
+```bash
+git clone https://github.com/<YOUR_USERNAME>/devops-projects.git
+cd devops-projects
+```
+
+### 2. Navigate to Any Project
+Each folder contains its own instructions and standalone executables. For example, to run Project 1:
+```bash
+cd project1-nginx-logs-analyser
+chmod +x nginx-logs-analyser.sh
+./nginx-logs-analyser.sh
+```
