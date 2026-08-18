@@ -1,0 +1,26 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+*.zip
+
+# Excluded by User Request
+scenarios.md
+**/web/
+*newsletter*
+
+# Test / scratch CSVs
+corrupted.csv
+test_file.csv
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
