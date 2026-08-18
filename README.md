@@ -10,7 +10,7 @@ A centralized repository containing practical, hands-on DevOps and Cloud Enginee
 | :---: | :--- | :--- | :--- | :---: |
 | **01** | [**Nginx Log Analyser**](./project1-nginx-logs-analyser) | `Bash`, `awk`, `grep`, `sort` | Automated shell script to parse Nginx access logs and report top IPs, requested paths, response codes, and user agents. | ✅ Completed |
 | **02** | [**Server Performance Stats**](./project2-server-performance-stats) | `Bash`, `awk`, `ps`, `top`, `df`, `free` | Lightweight system health analysis tool reporting CPU, Memory, Disk usage, top consuming processes, and OS metrics. | ✅ Completed |
-| **03** | *Upcoming Project* | `TBD` | *In progress / Planned* | ⏳ Upcoming |
+| **03** | [**AWS IaC File Processing Pipeline**](./project3-aws-iac-file-processing) | `Terraform`, `AWS S3`, `SQS`, `Lambda`, `Python` | Asynchronous event-driven file processing pipeline that buffers bursts with SQS, aggregates metrics with Lambda, and isolates errors with a DLQ. | ✅ Completed |
 
 ---
 
@@ -29,6 +29,12 @@ devops-projects/
 │   ├── server-stats.sh                    # System performance monitor script
 │   └── README.md                          # Project-specific documentation
 │
+├── project3-aws-iac-file-processing/      # Project 3: Serverless Asynchronous File Processing
+│   ├── terraform/                         # Terraform IaC definitions
+│   ├── src/                               # Lambda Python worker source code
+│   ├── sample-data/                       # Sample test datasets
+│   └── README.md                          # Project-specific documentation
+│
 └── README.md                              # Main repository index (this file)
 ```
 
@@ -38,7 +44,7 @@ devops-projects/
 
 - **Scripting & Automation**: Bash, Linux POSIX Utilities (`awk`, `sed`, `grep`, `sort`, `uniq`, `ps`, `top`), Python
 - **Version Control**: Git, GitHub
-- **Cloud & DevOps**: AWS, Docker, Kubernetes, Terraform, CI/CD Pipelines
+- **Cloud & DevOps**: AWS (S3, SQS, Lambda, CloudWatch, IAM), Docker, Kubernetes, Terraform (IaC), CI/CD Pipelines
 
 ---
 
@@ -65,4 +71,12 @@ Each folder contains its own instructions and standalone executables. For exampl
   cd project2-server-performance-stats
   chmod +x server-stats.sh
   ./server-stats.sh
+  ```
+
+* **Project 3 (AWS IaC File Processing Pipeline):**
+  ```bash
+  cd project3-aws-iac-file-processing/terraform
+  terraform init
+  terraform plan
+  terraform apply
   ```
